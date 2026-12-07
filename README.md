@@ -13,14 +13,7 @@ Run Node.js natively on your jailbroken iPhone.
 
 ```bash
 # On iPhone
-dpkg -i nodejs_18.20.4-1_iphoneos-arm64.deb
-```
-
-### Method 2: Add Repo
-
-Add our repo to your package manager:
-```
-https://imcynic.github.io/nodejs-ios/
+sudo dpkg -i com.crossdarkrix.nodejs_18.20.4-5_iphoneos-arm64.deb
 ```
 
 ## Usage
@@ -112,11 +105,6 @@ cp ../ClaudeCode-iOS/node .
 ```
 
 Output: `dist/nodejs_18.20.4-1_iphoneos-arm64.deb`
-
-## Related Projects
-
-- [Claude Code for iOS](https://github.com/imcynic/claude-code-ios) - Claude Code CLI bundled with Node.js
-- [nodejs-mobile](https://github.com/nickscha/nodejs-mobile) - iOS Node.js patches
 
 ## License
 
